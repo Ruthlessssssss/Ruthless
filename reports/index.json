@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.29.0"
   },
   "entries": [
+    {
+      "id": "20261205-214921-jffr",
+      "title": "Ruthless Dreamspear",
+      "commanders": [
+        "Ruthless Dreamspear"
+      ],
+      "guild": {
+        "id": "15CEC1FA-3286-40B6-B687-1E8F80970C4D",
+        "name": "Knights Of The Temple",
+        "tag": "KnT"
+      },
+      "dateStart": "2026-12-06T02:49:21.000Z",
+      "dateEnd": "2026-12-06T03:29:37.196Z",
+      "dateLabel": "12/5/2026, 9:49:21 PM - 12/5/2026, 10:29:37 PM",
+      "url": "https://Ruthlessssssss.github.io/Ruthless/?report=20261205-214921-jffr",
+      "publishedBy": "Ruthlessssssss",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 32,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 21,
+        "avgEnemySize": 37
+      }
+    },
     {
       "id": "20261202-210250-vri0",
       "title": "Ruthless Dreamspear",
