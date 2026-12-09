@@ -5,9 +5,43 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.34.0"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261208-210521-yju0",
+      "title": "Ruthless Dreamspear",
+      "commanders": [
+        "Ruthless Dreamspear"
+      ],
+      "guild": {
+        "id": "15CEC1FA-3286-40B6-B687-1E8F80970C4D",
+        "name": "Knights Of The Temple",
+        "tag": "KnT"
+      },
+      "dateStart": "2026-12-09T02:05:21.000Z",
+      "dateEnd": "2026-12-09T02:33:12.989Z",
+      "dateLabel": "12/8/2026, 9:05:21 PM - 12/8/2026, 9:33:12 PM",
+      "url": "https://Ruthlessssssss.github.io/Ruthless/?report=20261208-210521-yju0",
+      "publishedBy": "Ruthlessssssss",
+      "summary": {
+        "borderlandsPct": 0.5952380952380952,
+        "mapSlices": [
+          {
+            "name": "Blue Borderlands",
+            "value": 25,
+            "color": "#3b82f6"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 17,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 26,
+        "avgEnemySize": 37
+      }
+    },
     {
       "id": "20261207-200531-mytv",
       "title": "Ankle Biting Pyro, Elder No Fun, Eristotle",
