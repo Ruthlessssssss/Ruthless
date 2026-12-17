@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261216-210955-8qna",
+      "title": "Ruthless Dreamspear",
+      "commanders": [
+        "Ruthless Dreamspear"
+      ],
+      "guild": {
+        "id": "15CEC1FA-3286-40B6-B687-1E8F80970C4D",
+        "name": "Knights Of The Temple",
+        "tag": "KnT"
+      },
+      "dateStart": "2026-12-17T02:09:55.000Z",
+      "dateEnd": "2026-12-17T03:08:46.268Z",
+      "dateLabel": "12/16/2026, 9:09:55 PM - 12/16/2026, 10:08:46 PM",
+      "url": "https://Ruthlessssssss.github.io/Ruthless/?report=20261216-210955-8qna",
+      "publishedBy": "Ruthlessssssss",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 39,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 18,
+        "avgEnemySize": 43
+      }
+    },
+    {
       "id": "20261214-200220-r568",
       "title": "Ankle Biting Pyro, Elder No Fun, Eristotle",
       "commanders": [
