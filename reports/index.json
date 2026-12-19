@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261218-212001-ft1h",
+      "title": "Majestic Dreamspear",
+      "commanders": [
+        "Majestic Dreamspear"
+      ],
+      "guild": {
+        "id": "969A9F02-44FF-46C9-89E7-7346353CF05F",
+        "name": "Legends Never",
+        "tag": "DIE"
+      },
+      "dateStart": "2026-12-19T02:20:01.000Z",
+      "dateEnd": "2026-12-19T03:26:51.458Z",
+      "dateLabel": "12/18/2026, 9:20:01 PM - 12/18/2026, 10:26:51 PM",
+      "url": "https://Ruthlessssssss.github.io/Ruthless/?report=20261218-212001-ft1h",
+      "publishedBy": "Ruthlessssssss",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 30,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 17,
+        "avgEnemySize": 43
+      }
+    },
+    {
       "id": "20261216-210955-8qna",
       "title": "Ruthless Dreamspear",
       "commanders": [
