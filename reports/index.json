@@ -9,6 +9,50 @@
   },
   "entries": [
     {
+      "id": "20261219-210501-1rmm",
+      "title": "Ruthless Dreamspear",
+      "commanders": [
+        "Ruthless Dreamspear"
+      ],
+      "guild": {
+        "id": "15CEC1FA-3286-40B6-B687-1E8F80970C4D",
+        "name": "Knights Of The Temple",
+        "tag": "KnT"
+      },
+      "dateStart": "2026-12-20T02:05:01.000Z",
+      "dateEnd": "2026-12-20T03:14:09.831Z",
+      "dateLabel": "12/19/2026, 9:05:01 PM - 12/19/2026, 10:14:09 PM",
+      "url": "https://Ruthlessssssss.github.io/Ruthless/?report=20261219-210501-1rmm",
+      "publishedBy": "Ruthlessssssss",
+      "summary": {
+        "borderlandsPct": 0.972972972972973,
+        "mapSlices": [
+          {
+            "name": "Red Borderlands",
+            "value": 33,
+            "color": "#ef4444"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 2,
+            "color": "#3b82f6"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 1,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 1,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 21,
+        "avgEnemySize": 42
+      }
+    },
+    {
       "id": "20261218-212001-ft1h",
       "title": "Majestic Dreamspear",
       "commanders": [
