@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261222-211505-om7u",
+      "title": "Ruthless Dreamspear",
+      "commanders": [
+        "Ruthless Dreamspear"
+      ],
+      "guild": {
+        "id": "15CEC1FA-3286-40B6-B687-1E8F80970C4D",
+        "name": "Knights Of The Temple",
+        "tag": "KnT"
+      },
+      "dateStart": "2026-12-23T02:15:05.000Z",
+      "dateEnd": "2026-12-23T04:13:04.108Z",
+      "dateLabel": "12/22/2026, 9:15:05 PM - 12/22/2026, 11:13:04 PM",
+      "url": "https://Ruthlessssssss.github.io/Ruthless/?report=20261222-211505-om7u",
+      "publishedBy": "Ruthlessssssss",
+      "summary": {
+        "borderlandsPct": 0.7142857142857143,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 10,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 4,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 23,
+        "avgEnemySize": 48
+      }
+    },
+    {
       "id": "20261221-200651-cazy",
       "title": "Elder No Fun, Eristotle",
       "commanders": [
